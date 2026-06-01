@@ -5,6 +5,8 @@ from telegram import Bot, Update, BotCommand
 from app.settings import settings
 from app.services.telegram import handle_channel, handle_callback_query, handle_inline_query
 
+import utils.transport
+import utils.session
 app = FastAPI(title="yube Telegram bot")
 bot = Bot(token=settings.telegram_token)
 
